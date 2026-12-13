@@ -1,0 +1,12 @@
+// Override link styling to prevent bolding when clicked
+a:link {
+  text-decoration: none;
+}
+
+a:visited {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
